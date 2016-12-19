@@ -1,12 +1,12 @@
 <!-- TOC START min:1 max:3 link:true update:true -->
   - [Base64](#base64)
-    - [Haskell](#haskell)
+    - [Haskell!](#haskell)
     - [Rust](#rust)
   - [Rust](#rust-1)
 - [Rust](#rust-2)
+    - [Haskell](#haskell)
     - [Haskell](#haskell-1)
     - [Haskell](#haskell-2)
-    - [Haskell](#haskell-3)
 
 <!-- TOC END -->
 
@@ -50,7 +50,7 @@ Base64
 
 
 
-### Haskell
+### Haskell!
 
 Haskell 0  
 Haskell 0  
