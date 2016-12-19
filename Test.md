@@ -14,36 +14,36 @@ Welcome to the atom-markdown-toc-auto wiki!
 
 ## Base64
 
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
+Base64  
 
 
 
@@ -52,231 +52,231 @@ hello
 
 ### Haskell
 
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
+Haskell 0  
 
 ### Rust
 
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
+Rust 0  
 
 ## Rust
 
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
+Rust 1  
 
 # Rust
 
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
+Rust 3  
 
 ### Haskell
 
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
+Haskell 1  
 
 ### Haskell
 
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
+Haskell 2  
 
 ### Haskell
 
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
-hello
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
+Haskell 3  
