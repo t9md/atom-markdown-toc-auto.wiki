@@ -7,7 +7,7 @@
   - [<kbd>a<kbd>b](#ab)
   - [<kbd>FIRST</kbd> TITLE](#first-title)
   - [<kbd>T W O</kbd> TITLE](#t-w-o-title)
-  - [<a href="https://google.com">GOOGLE</a> AND APPLE.](#google-and-apple)
+  - [GOOGLE AND APPLE.](#google-and-apple)
   - [TESTING <kbd>KEYBOARD</kbd>](#testing-keyboard)
 
 <!-- TOC END -->
