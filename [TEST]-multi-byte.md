@@ -65,8 +65,6 @@
 
 ## <kbd>FIRST</kbd> TITLE
 
-## <kbd>FIRST</kbd>TITLE
-
 ## <a href="https://google.com">GOOGLE</a> AND APPLE.
 
 ## TESTING <kbd>KEYBOARD</kbd>
