@@ -4,10 +4,10 @@
   - [日本語の-ハイフン-を-含む-ヘッダー](#日本語の-ハイフン-を-含む-ヘッダー)
   - [double--hypen--header](#double--hypen--header)
 - [Headers includes TAG](#headers-includes-tag)
-  - [<kbd>a<kbd>b](#kbdakbdb)
+  - [<kbd>a<kbd>b](#ab)
   - [<kbd>FIRST</kbd> TITLE](#first-title)
   - [<kbd>T W O</kbd> TITLE](#t-w-o-title)
-  - [<a href="https://google.com">GOOGLE</a> AND APPLE.](#a-hrefhttpsgooglecomgooglea-and-apple)
+  - [<a href="https://google.com">GOOGLE</a> AND APPLE.](#google-and-apple)
   - [TESTING <kbd>KEYBOARD</kbd>](#testing-keyboard)
 
 <!-- TOC END -->
