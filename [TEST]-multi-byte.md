@@ -59,6 +59,8 @@
 
 ## 日本語のヘッダーレベル2
 
+## 日本語の-ハイフン-を-含む-ヘッダー
+
 ## double--hypen--header
 
 # Headers includes TAG
