@@ -11,3 +11,9 @@
 ## 日本語のヘッダーレベル2
 
 ## double--hypen--header
+
+# Headers includes TAG
+
+## <kbd>FIRST<kbd> TITLE
+## <a href="https://google.com">GOOGLE</a> AND APPLE.
+## TESTING <kbd>KEYBOARD<kbd>
